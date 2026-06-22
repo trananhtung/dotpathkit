@@ -1,6 +1,6 @@
 {
   "name": "dotpathkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tiny, type-safe deep get/set by dot-path — immutable set/unset, prototype-pollution safe, array-index syntax. Zero dependencies.",
   "keywords": [
     "get",
